@@ -1,0 +1,162 @@
+.machine-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 0.85rem;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .machine-layout { grid-template-columns: 1fr; }
+}
+
+/* Info Rows */
+.info-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.info-row:last-child { border-bottom: none; }
+
+.info-label {
+  min-width: 140px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.info-value {
+  font-size: 0.82rem;
+  color: var(--text-primary);
+  flex: 1;
+}
+
+/* Controller */
+.controller-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.75rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  margin-bottom: 0.5rem;
+}
+
+.controller-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--cyan-glow);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.controller-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 0.3rem;
+}
+
+.controller-detail {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.15rem;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Sensors */
+.sensor-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.sensor-detail-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 0.85rem;
+  transition: border-color var(--transition);
+}
+
+.sensor-detail-card:hover { border-color: var(--border-hover); }
+
+.sensor-detail-header {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
+.sensor-detail-icon {
+  width: 32px;
+  height: 32px;
+  background: var(--bg-primary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sensor-detail-name {
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.sensor-detail-model {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.sensor-spec-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.3rem 0;
+  border-top: 1px solid var(--border-color);
+}
+
+.sensor-spec-key {
+  min-width: 100px;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.sensor-spec-val {
+  font-size: 0.72rem;
+  color: var(--text-primary);
+}
+
+/* Hardware */
+.hardware-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.hardware-item:last-child { border-bottom: none; }
+
+.hardware-name {
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 0.1rem;
+}
+
+.hardware-role {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+}
+
+.hardware-spec {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  font-family: 'JetBrains Mono', monospace;
+  margin-top: 0.1rem;
+}

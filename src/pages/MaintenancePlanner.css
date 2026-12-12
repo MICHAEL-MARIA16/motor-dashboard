@@ -1,0 +1,118 @@
+.maintenance-upcoming {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.upcoming-task-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-left: 3px solid;
+}
+
+.upcoming-task--high { border-left-color: var(--red); }
+.upcoming-task--medium { border-left-color: var(--orange); }
+.upcoming-task--low { border-left-color: var(--blue-info); }
+
+.upcoming-task-icon {
+  width: 32px;
+  height: 32px;
+  background: var(--cyan-glow);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.upcoming-task-info { flex: 1; }
+
+.upcoming-task-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.upcoming-task-date {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.1rem;
+}
+
+.maintenance-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.maintenance-task-card {
+  transition: all var(--transition);
+}
+
+.maintenance-task-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  user-select: none;
+}
+
+.maintenance-task-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.maintenance-task-info { flex: 1; }
+
+.maintenance-task-title {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.maintenance-task-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  margin-top: 0.1rem;
+  flex-wrap: wrap;
+}
+
+.maintenance-task-meta > span {
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.maintenance-task-details {
+  padding-top: 0.5rem;
+}
+
+.maintenance-remarks {
+  padding: 0.5rem 0.65rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+  border-left: 3px solid var(--cyan);
+  margin-bottom: 0.25rem;
+}
+
+.subtask-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}

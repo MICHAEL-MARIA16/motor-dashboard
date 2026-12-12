@@ -1,0 +1,118 @@
+.live-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 1100px) { .live-cards { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .live-cards { grid-template-columns: 1fr; } }
+
+.live-reading-card {
+  transition: all var(--transition);
+}
+
+.live-card--normal { border-color: rgba(16, 185, 129, 0.2); }
+.live-card--warning { border-color: rgba(245, 158, 11, 0.4); background: rgba(245, 158, 11, 0.04); }
+.live-card--critical { border-color: rgba(239, 68, 68, 0.4); background: rgba(239, 68, 68, 0.04); animation: glow-pulse 2s infinite; }
+
+.live-card-label {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-secondary);
+}
+
+.live-card-value {
+  font-size: 2rem;
+  font-weight: 700;
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  margin-bottom: 0.3rem;
+}
+
+.live-card-unit {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.live-card-status {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+/* Charts */
+.live-charts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+}
+
+@media (max-width: 900px) { .live-charts-grid { grid-template-columns: 1fr; } }
+
+.live-chart-card {
+  min-height: 280px;
+}
+
+/* Legend */
+.live-chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+}
+
+.legend-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.legend-line {
+  display: inline-block;
+  width: 16px;
+  border-top: 2px dashed;
+  vertical-align: middle;
+}
+
+/* Time range */
+.time-range-selector {
+  display: flex;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.time-range-btn {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  font-family: inherit;
+  background: transparent;
+  border: none;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition);
+  border-right: 1px solid var(--border-color);
+}
+
+.time-range-btn:last-child { border-right: none; }
+
+.time-range-btn.active {
+  background: var(--cyan-glow);
+  color: var(--cyan);
+}
+
+.time-range-btn:hover:not(.active) {
+  background: var(--card-bg-hover);
+  color: var(--text-primary);
+}

@@ -1,0 +1,141 @@
+.machine3d-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 0.85rem;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .machine3d-layout { grid-template-columns: 1fr; }
+}
+
+.machine3d-status-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid var(--border-color);
+  flex-wrap: wrap;
+}
+
+.machine3d-legend {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.65rem 1rem;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.68rem;
+  color: var(--text-secondary);
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Sensor Info */
+.machine3d-sensor-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
+  border-bottom: 2px solid;
+}
+
+.machine3d-sensor-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.machine3d-sensor-name {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 0.1rem;
+}
+
+.machine3d-spec-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.4rem 0;
+  border-top: 1px solid var(--border-color);
+  font-size: 0.72rem;
+}
+
+.machine3d-spec-key {
+  min-width: 90px;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  font-size: 0.65rem;
+}
+
+.machine3d-spec-val {
+  color: var(--text-primary);
+}
+
+.machine3d-sensor-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  width: 100%;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.75rem;
+  color: var(--text-primary);
+  cursor: pointer;
+  font-family: inherit;
+  transition: all var(--transition);
+  text-align: left;
+}
+
+.machine3d-sensor-btn:hover {
+  background: var(--card-bg-hover);
+  border-color: var(--border-hover);
+}
+
+/* Live Readings */
+.machine3d-live-readings {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.machine3d-live-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 0;
+  font-size: 0.78rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.machine3d-live-row:last-child { border-bottom: none; }
+
+.machine3d-live-row span:last-child {
+  margin-left: auto;
+  font-weight: 600;
+}
+
+/* 3D Label */
+.sensor-label-3d {
+  background: rgba(11, 18, 32, 0.9);
+  border: 1px solid rgba(34, 211, 238, 0.4);
+  border-radius: 4px;
+  padding: 2px 6px;
+  font-size: 9px;
+  color: #22D3EE;
+  white-space: pre;
+  text-align: center;
+  font-family: 'JetBrains Mono', monospace;
+  pointer-events: none;
+  user-select: none;
+}
